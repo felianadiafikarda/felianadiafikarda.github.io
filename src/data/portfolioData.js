@@ -121,6 +121,28 @@ export const experiences = [
 
 export const projects = [
   {
+    id: "proj-6",
+    title: "NotaKilat — Instant Invoice & Receipt Generator",
+    role: "Fullstack Developer",
+    description: "Built a fast, self-contained modular monolith web application in Go for freelancers and MSMEs to create, manage, and print professional invoices and receipts in under a minute. Features dynamic line-item calculation via HTMX, automatic discount, PPN, and PPh 23 computations with Indonesian Terbilang conversion, a lightweight client directory, business profile management with logo uploads and an HTML5 canvas digital signature pad, one-click status tracking (Draft, Sent, Paid), invoice duplication, and clean A4 print/PDF layouts.",
+    tags: [
+      "Go",
+      "SQLite",
+      "HTMX",
+      "HTML5 Templates",
+      "Tailwind CSS",
+      "HTML5 Canvas"
+    ],
+    link: "https://github.com/felianadiafikarda/pembuatanInvoice",
+    images: [
+      { src: "/images/notaKilatDashboard.png", alt: "NotaKilat — Dashboard & Billing Summary (Draft, Sent, Paid)" },
+      { src: "/images/notaKilatCreateNew.png.png", alt: "NotaKilat — Create New Invoice/Receipt Form (Document Info & Client)" },
+      { src: "/images/notaKilatCreateNew2.png", alt: "NotaKilat — Line Items, Discount, Tax & Terbilang Summary" },
+      { src: "/images/notaKilat.png", alt: "NotaKilat — Printable Invoice View with Discount & Terbilang" },
+      { src: "/images/notaKilat2.png", alt: "NotaKilat — Kwitansi Mode with Paid Stamp (LUNAS) & Payment Info" }
+    ]
+  },
+  {
     id: "proj-4",
     title: "Online Photo Studio Booking Web Application",
     role: "Fullstack Developer",
