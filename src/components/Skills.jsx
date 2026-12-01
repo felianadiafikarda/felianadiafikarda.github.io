@@ -6,7 +6,7 @@ import { skills, tools } from '../data/portfolioData';
 const skillGroups = [
   {
     title: 'Hard Skills & Technologies',
-    count: '16 PROFICIENCIES',
+    count: '19 PROFICIENCIES',
     items: skills.hardSkills,
     accent: 'from-sky-500 to-indigo-500',
     chipClass: 'bg-sky-50/80 border-sky-200/80 text-sky-800 hover:bg-sky-500 hover:text-white hover:border-sky-500 dark:bg-sky-950/40 dark:border-sky-500/20 dark:text-sky-300 dark:hover:bg-sky-500 dark:hover:text-white',

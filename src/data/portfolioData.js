@@ -285,9 +285,9 @@ export const trainingCertifications = [
 
 export const skills = {
   hardSkills: [
-    "Laravel",  "PHP", "HTML", "CSS", "Tailwind", "JavaScript",  "Next.js", "React.Js","Python", 
+    "Laravel",  "PHP", "HTML", "CSS", "Tailwind", "JavaScript",  "Node.js","Next.js", "React.js","Python", 
     "Data Cleaning", "Data Preprocessing", "Data Visualization", "Database Management",
-    "Python", "SQL", "MySQL", "PostgreSQL", "ERD" 
+    "SQL", "MySQL", "PostgreSQL", "ERD" , "Golang"
   ],
   softSkills: [
     "Analytical Thinking", "Problem Solving", "Attention to Detail", "Communication",
