@@ -136,7 +136,7 @@ export const projects = [
     link: "https://github.com/felianadiafikarda/pembuatanInvoice",
     images: [
       { src: "/images/notaKilatDashboard.png", alt: "NotaKilat — Dashboard & Billing Summary (Draft, Sent, Paid)" },
-      { src: "/images/notaKilatCreateNew.png.png", alt: "NotaKilat — Create New Invoice/Receipt Form (Document Info & Client)" },
+      { src: "/images/notaKilatCreateNew.png", alt: "NotaKilat — Create New Invoice/Receipt Form (Document Info & Client)" },
       { src: "/images/notaKilatCreateNew2.png", alt: "NotaKilat — Line Items, Discount, Tax & Terbilang Summary" },
       { src: "/images/notaKilat.png", alt: "NotaKilat — Printable Invoice View with Discount & Terbilang" },
       { src: "/images/notaKilat2.png", alt: "NotaKilat — Kwitansi Mode with Paid Stamp (LUNAS) & Payment Info" }
